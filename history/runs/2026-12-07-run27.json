@@ -1,0 +1,3329 @@
+{
+  "run_number": "27",
+  "run_id": "47825482375",
+  "started_at": "2026-12-07T13:00:52Z",
+  "target": "prod",
+  "publishable": {
+    "home": {
+      "mobile": "lighthouse-home-prod-mobile-run1.html",
+      "desktop": "lighthouse-home-prod-desktop-run1.html"
+    },
+    "kontakti": {
+      "mobile": "lighthouse-kontakti-prod-mobile-run1.html",
+      "desktop": "lighthouse-kontakti-prod-desktop-run2.html"
+    },
+    "shop": {
+      "mobile": "lighthouse-shop-prod-mobile-run2.html",
+      "desktop": "lighthouse-shop-prod-desktop-run1.html"
+    },
+    "vendor": {
+      "mobile": "lighthouse-vendor-prod-mobile-run1.html",
+      "desktop": "lighthouse-vendor-prod-desktop-run1.html"
+    }
+  },
+  "pages": {
+    "home": {
+      "url": "https://darivreme.com/",
+      "mobile": {
+        "n_attempted": 5,
+        "n_valid": 5,
+        "n_captcha": 0,
+        "n_no_perf": 0,
+        "runs": [
+          {
+            "file": "lighthouse-home-prod-mobile-run1.json",
+            "finalUrl": "https://darivreme.com/",
+            "requestedUrl": "https://darivreme.com/",
+            "fetchTime": "2026-12-07T12:58:48.558Z",
+            "lhVersion": "12.8.2",
+            "perf": 83,
+            "a11y": 99,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 1676,
+            "lcp_ms": 2576,
+            "cls": 0.23,
+            "tbt_ms": 140,
+            "si_ms": 2159,
+            "tti_ms": 7570,
+            "unused_css_ms": 0,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 234866,
+            "render_blocking_ms": 495,
+            "bootup_time_ms": 748,
+            "total_bytes": 1462959,
+            "main_thread_ms": 1782,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 78,
+                "main_thread_ms": 190,
+                "transfer_bytes": 183725
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43670
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 1.34,
+                "transfer_bytes": 1219
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 546
+              },
+              {
+                "entity": "Google Analytics",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 0
+              }
+            ],
+            "third_party_blocking_ms": 78,
+            "run_idx": 1
+          },
+          {
+            "file": "lighthouse-home-prod-mobile-run2.json",
+            "finalUrl": "https://darivreme.com/",
+            "requestedUrl": "https://darivreme.com/",
+            "fetchTime": "2026-12-07T12:59:02.016Z",
+            "lhVersion": "12.8.2",
+            "perf": 94,
+            "a11y": 99,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 1697,
+            "lcp_ms": 2747,
+            "cls": 0,
+            "tbt_ms": 135,
+            "si_ms": 1776,
+            "tti_ms": 7364,
+            "unused_css_ms": 150,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 236358,
+            "render_blocking_ms": 529,
+            "bootup_time_ms": 640,
+            "total_bytes": 1461133,
+            "main_thread_ms": 1359,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 105,
+                "main_thread_ms": 221,
+                "transfer_bytes": 183330
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43204
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.74,
+                "transfer_bytes": 1219
+              }
+            ],
+            "third_party_blocking_ms": 105,
+            "run_idx": 2
+          },
+          {
+            "file": "lighthouse-home-prod-mobile-run3.json",
+            "finalUrl": "https://darivreme.com/",
+            "requestedUrl": "https://darivreme.com/",
+            "fetchTime": "2026-12-07T12:59:13.458Z",
+            "lhVersion": "12.8.2",
+            "perf": 90,
+            "a11y": 99,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 1728,
+            "lcp_ms": 3434,
+            "cls": 0,
+            "tbt_ms": 122,
+            "si_ms": 2504,
+            "tti_ms": 7041,
+            "unused_css_ms": 0,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 235704,
+            "render_blocking_ms": 485,
+            "bootup_time_ms": 831,
+            "total_bytes": 1461129,
+            "main_thread_ms": 1706,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 83,
+                "main_thread_ms": 192,
+                "transfer_bytes": 183326
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43204
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 2.78,
+                "transfer_bytes": 1219
+              }
+            ],
+            "third_party_blocking_ms": 83,
+            "run_idx": 3
+          },
+          {
+            "file": "lighthouse-home-prod-mobile-run4.json",
+            "finalUrl": "https://darivreme.com/",
+            "requestedUrl": "https://darivreme.com/",
+            "fetchTime": "2026-12-07T12:59:24.939Z",
+            "lhVersion": "12.8.2",
+            "perf": 84,
+            "a11y": 99,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 1670,
+            "lcp_ms": 4321,
+            "cls": 0,
+            "tbt_ms": 101,
+            "si_ms": 1670,
+            "tti_ms": 6756,
+            "unused_css_ms": 150,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 900,
+            "unused_js_bytes": 236358,
+            "render_blocking_ms": 496,
+            "bootup_time_ms": 639,
+            "total_bytes": 1461127,
+            "main_thread_ms": 1314,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 61,
+                "main_thread_ms": 171,
+                "transfer_bytes": 183324
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43204
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.74,
+                "transfer_bytes": 1219
+              }
+            ],
+            "third_party_blocking_ms": 61,
+            "run_idx": 4
+          },
+          {
+            "file": "lighthouse-home-prod-mobile-run5.json",
+            "finalUrl": "https://darivreme.com/",
+            "requestedUrl": "https://darivreme.com/",
+            "fetchTime": "2026-12-07T12:59:36.088Z",
+            "lhVersion": "12.8.2",
+            "perf": 84,
+            "a11y": 99,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 1670,
+            "lcp_ms": 4321,
+            "cls": 0,
+            "tbt_ms": 100,
+            "si_ms": 1670,
+            "tti_ms": 6752,
+            "unused_css_ms": 150,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 900,
+            "unused_js_bytes": 236331,
+            "render_blocking_ms": 489,
+            "bootup_time_ms": 654,
+            "total_bytes": 1461153,
+            "main_thread_ms": 1490,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 62,
+                "main_thread_ms": 172,
+                "transfer_bytes": 183350
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43204
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.9,
+                "transfer_bytes": 1219
+              }
+            ],
+            "third_party_blocking_ms": 62,
+            "run_idx": 5
+          }
+        ],
+        "summary": {
+          "perf": {
+            "n": 5,
+            "median": 84,
+            "min": 83,
+            "max": 94,
+            "p25": 84,
+            "p75": 90
+          },
+          "a11y": {
+            "n": 5,
+            "median": 99,
+            "min": 99,
+            "max": 99,
+            "p25": 99,
+            "p75": 99
+          },
+          "bp": {
+            "n": 5,
+            "median": 100,
+            "min": 96,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "seo": {
+            "n": 5,
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "fcp_ms": {
+            "n": 5,
+            "median": 1676,
+            "min": 1670,
+            "max": 1728,
+            "p25": 1670,
+            "p75": 1697
+          },
+          "lcp_ms": {
+            "n": 5,
+            "median": 3434,
+            "min": 2576,
+            "max": 4321,
+            "p25": 2747,
+            "p75": 4321
+          },
+          "cls": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 0.23,
+            "p25": 0,
+            "p75": 0
+          },
+          "tbt_ms": {
+            "n": 5,
+            "median": 122,
+            "min": 100,
+            "max": 140,
+            "p25": 101,
+            "p75": 135
+          },
+          "si_ms": {
+            "n": 5,
+            "median": 1776,
+            "min": 1670,
+            "max": 2504,
+            "p25": 1670,
+            "p75": 2159
+          },
+          "tti_ms": {
+            "n": 5,
+            "median": 7041,
+            "min": 6752,
+            "max": 7570,
+            "p25": 6756,
+            "p75": 7364
+          },
+          "unused_css_ms": {
+            "n": 5,
+            "median": 150,
+            "min": 0,
+            "max": 150,
+            "p25": 0,
+            "p75": 150
+          },
+          "unused_css_bytes": {
+            "n": 5,
+            "median": 13880,
+            "min": 13880,
+            "max": 13880,
+            "p25": 13880,
+            "p75": 13880
+          },
+          "unused_js_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 900,
+            "p25": 0,
+            "p75": 900
+          },
+          "unused_js_bytes": {
+            "n": 5,
+            "median": 236331,
+            "min": 234866,
+            "max": 236358,
+            "p25": 235704,
+            "p75": 236358
+          },
+          "render_blocking_ms": {
+            "n": 5,
+            "median": 495,
+            "min": 485,
+            "max": 529,
+            "p25": 489,
+            "p75": 496
+          },
+          "bootup_time_ms": {
+            "n": 5,
+            "median": 654,
+            "min": 639,
+            "max": 831,
+            "p25": 640,
+            "p75": 748
+          },
+          "total_bytes": {
+            "n": 5,
+            "median": 1461133,
+            "min": 1461127,
+            "max": 1462959,
+            "p25": 1461129,
+            "p75": 1461153
+          },
+          "main_thread_ms": {
+            "n": 5,
+            "median": 1490,
+            "min": 1314,
+            "max": 1782,
+            "p25": 1359,
+            "p75": 1706
+          },
+          "third_party_blocking_ms": {
+            "n": 5,
+            "median": 78,
+            "min": 61,
+            "max": 105,
+            "p25": 62,
+            "p75": 83
+          }
+        }
+      },
+      "desktop": {
+        "n_attempted": 5,
+        "n_valid": 5,
+        "n_captcha": 0,
+        "n_no_perf": 0,
+        "runs": [
+          {
+            "file": "lighthouse-home-prod-desktop-run1.json",
+            "finalUrl": "https://darivreme.com/",
+            "requestedUrl": "https://darivreme.com/",
+            "fetchTime": "2026-12-07T12:58:48.054Z",
+            "lhVersion": "12.8.2",
+            "perf": 99,
+            "a11y": 99,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 476,
+            "lcp_ms": 885,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 741,
+            "tti_ms": 887,
+            "unused_css_ms": 0,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 120,
+            "unused_js_bytes": 234841,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 106,
+            "total_bytes": 1808973,
+            "main_thread_ms": 389,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 42,
+                "transfer_bytes": 183603
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43671
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.2,
+                "transfer_bytes": 1231
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 546
+              },
+              {
+                "entity": "Google Analytics",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 0
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 1
+          },
+          {
+            "file": "lighthouse-home-prod-desktop-run2.json",
+            "finalUrl": "https://darivreme.com/",
+            "requestedUrl": "https://darivreme.com/",
+            "fetchTime": "2026-12-07T12:59:02.300Z",
+            "lhVersion": "12.8.2",
+            "perf": 99,
+            "a11y": 99,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 382,
+            "lcp_ms": 926,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 639,
+            "tti_ms": 930,
+            "unused_css_ms": 0,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 120,
+            "unused_js_bytes": 236355,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 92,
+            "total_bytes": 1807587,
+            "main_thread_ms": 387,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 38,
+                "transfer_bytes": 183353
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43205
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.23,
+                "transfer_bytes": 1231
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 2
+          },
+          {
+            "file": "lighthouse-home-prod-desktop-run3.json",
+            "finalUrl": "https://darivreme.com/",
+            "requestedUrl": "https://darivreme.com/",
+            "fetchTime": "2026-12-07T12:59:14.042Z",
+            "lhVersion": "12.8.2",
+            "perf": 99,
+            "a11y": 99,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 458,
+            "lcp_ms": 982,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 680,
+            "tti_ms": 984,
+            "unused_css_ms": 0,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 110,
+            "unused_js_bytes": 236355,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 87,
+            "total_bytes": 1807581,
+            "main_thread_ms": 325,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 37,
+                "transfer_bytes": 183347
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43205
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.2,
+                "transfer_bytes": 1231
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 3
+          },
+          {
+            "file": "lighthouse-home-prod-desktop-run4.json",
+            "finalUrl": "https://darivreme.com/",
+            "requestedUrl": "https://darivreme.com/",
+            "fetchTime": "2026-12-07T12:59:25.682Z",
+            "lhVersion": "12.8.2",
+            "perf": 99,
+            "a11y": 99,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 472,
+            "lcp_ms": 1006,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 699,
+            "tti_ms": 1008,
+            "unused_css_ms": 0,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 100,
+            "unused_js_bytes": 235769,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 100,
+            "total_bytes": 1807580,
+            "main_thread_ms": 409,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 43,
+                "transfer_bytes": 183347
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43204
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.26,
+                "transfer_bytes": 1231
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 4
+          },
+          {
+            "file": "lighthouse-home-prod-desktop-run5.json",
+            "finalUrl": "https://darivreme.com/",
+            "requestedUrl": "https://darivreme.com/",
+            "fetchTime": "2026-12-07T12:59:36.977Z",
+            "lhVersion": "12.8.2",
+            "perf": 99,
+            "a11y": 99,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 469,
+            "lcp_ms": 988,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 667,
+            "tti_ms": 990,
+            "unused_css_ms": 0,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 80,
+            "unused_js_bytes": 236388,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 91,
+            "total_bytes": 1807580,
+            "main_thread_ms": 320,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 39,
+                "transfer_bytes": 183347
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43204
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.19,
+                "transfer_bytes": 1231
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 5
+          }
+        ],
+        "summary": {
+          "perf": {
+            "n": 5,
+            "median": 99,
+            "min": 99,
+            "max": 99,
+            "p25": 99,
+            "p75": 99
+          },
+          "a11y": {
+            "n": 5,
+            "median": 99,
+            "min": 99,
+            "max": 99,
+            "p25": 99,
+            "p75": 99
+          },
+          "bp": {
+            "n": 5,
+            "median": 100,
+            "min": 96,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "seo": {
+            "n": 5,
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "fcp_ms": {
+            "n": 5,
+            "median": 469,
+            "min": 382,
+            "max": 476,
+            "p25": 458,
+            "p75": 472
+          },
+          "lcp_ms": {
+            "n": 5,
+            "median": 982,
+            "min": 885,
+            "max": 1006,
+            "p25": 926,
+            "p75": 988
+          },
+          "cls": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          },
+          "tbt_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          },
+          "si_ms": {
+            "n": 5,
+            "median": 680,
+            "min": 639,
+            "max": 741,
+            "p25": 667,
+            "p75": 699
+          },
+          "tti_ms": {
+            "n": 5,
+            "median": 984,
+            "min": 887,
+            "max": 1008,
+            "p25": 930,
+            "p75": 990
+          },
+          "unused_css_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          },
+          "unused_css_bytes": {
+            "n": 5,
+            "median": 13880,
+            "min": 13880,
+            "max": 13880,
+            "p25": 13880,
+            "p75": 13880
+          },
+          "unused_js_ms": {
+            "n": 5,
+            "median": 110,
+            "min": 80,
+            "max": 120,
+            "p25": 100,
+            "p75": 120
+          },
+          "unused_js_bytes": {
+            "n": 5,
+            "median": 236355,
+            "min": 234841,
+            "max": 236388,
+            "p25": 235769,
+            "p75": 236355
+          },
+          "render_blocking_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          },
+          "bootup_time_ms": {
+            "n": 5,
+            "median": 92,
+            "min": 87,
+            "max": 106,
+            "p25": 91,
+            "p75": 100
+          },
+          "total_bytes": {
+            "n": 5,
+            "median": 1807581,
+            "min": 1807580,
+            "max": 1808973,
+            "p25": 1807580,
+            "p75": 1807587
+          },
+          "main_thread_ms": {
+            "n": 5,
+            "median": 387,
+            "min": 320,
+            "max": 409,
+            "p25": 325,
+            "p75": 389
+          },
+          "third_party_blocking_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          }
+        }
+      }
+    },
+    "kontakti": {
+      "url": "https://darivreme.com/za-nas/",
+      "mobile": {
+        "n_attempted": 5,
+        "n_valid": 5,
+        "n_captcha": 0,
+        "n_no_perf": 0,
+        "runs": [
+          {
+            "file": "lighthouse-kontakti-prod-mobile-run1.json",
+            "finalUrl": "https://darivreme.com/za-nas/",
+            "requestedUrl": "https://darivreme.com/kontakti/",
+            "fetchTime": "2026-12-07T12:59:22.055Z",
+            "lhVersion": "12.8.2",
+            "perf": 83,
+            "a11y": 100,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 1775,
+            "lcp_ms": 4262,
+            "cls": 0,
+            "tbt_ms": 109,
+            "si_ms": 3574,
+            "tti_ms": 6572,
+            "unused_css_ms": 0,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 860,
+            "unused_js_bytes": 233900,
+            "render_blocking_ms": 572,
+            "bootup_time_ms": 584,
+            "total_bytes": 2165634,
+            "main_thread_ms": 1215,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 81,
+                "main_thread_ms": 189,
+                "transfer_bytes": 183606
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43671
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.78,
+                "transfer_bytes": 1217
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 546
+              },
+              {
+                "entity": "Google Analytics",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 0
+              }
+            ],
+            "third_party_blocking_ms": 81,
+            "run_idx": 1
+          },
+          {
+            "file": "lighthouse-kontakti-prod-mobile-run2.json",
+            "finalUrl": "https://darivreme.com/za-nas/",
+            "requestedUrl": "https://darivreme.com/kontakti/",
+            "fetchTime": "2026-12-07T12:59:34.979Z",
+            "lhVersion": "12.8.2",
+            "perf": 92,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 1517,
+            "lcp_ms": 3092,
+            "cls": 0,
+            "tbt_ms": 75,
+            "si_ms": 3599,
+            "tti_ms": 5943,
+            "unused_css_ms": 150,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 236106,
+            "render_blocking_ms": 342,
+            "bootup_time_ms": 556,
+            "total_bytes": 1898159,
+            "main_thread_ms": 1210,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 69,
+                "main_thread_ms": 177,
+                "transfer_bytes": 183346
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43205
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.86,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 69,
+            "run_idx": 2
+          },
+          {
+            "file": "lighthouse-kontakti-prod-mobile-run3.json",
+            "finalUrl": "https://darivreme.com/za-nas/",
+            "requestedUrl": "https://darivreme.com/kontakti/",
+            "fetchTime": "2026-12-07T12:59:46.518Z",
+            "lhVersion": "12.8.2",
+            "perf": 82,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 1517,
+            "lcp_ms": 4709,
+            "cls": 0,
+            "tbt_ms": 108,
+            "si_ms": 2743,
+            "tti_ms": 6001,
+            "unused_css_ms": 150,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 750,
+            "unused_js_bytes": 235486,
+            "render_blocking_ms": 354,
+            "bootup_time_ms": 572,
+            "total_bytes": 1898159,
+            "main_thread_ms": 1147,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 72,
+                "main_thread_ms": 178,
+                "transfer_bytes": 183346
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43205
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 1.02,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 72,
+            "run_idx": 3
+          },
+          {
+            "file": "lighthouse-kontakti-prod-mobile-run4.json",
+            "finalUrl": "https://darivreme.com/za-nas/",
+            "requestedUrl": "https://darivreme.com/kontakti/",
+            "fetchTime": "2026-12-07T12:59:58.025Z",
+            "lhVersion": "12.8.2",
+            "perf": 89,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 1517,
+            "lcp_ms": 3543,
+            "cls": 0,
+            "tbt_ms": 103,
+            "si_ms": 2689,
+            "tti_ms": 5989,
+            "unused_css_ms": 150,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 236106,
+            "render_blocking_ms": 348,
+            "bootup_time_ms": 573,
+            "total_bytes": 1898159,
+            "main_thread_ms": 1184,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 74,
+                "main_thread_ms": 182,
+                "transfer_bytes": 183346
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43205
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 1.04,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 74,
+            "run_idx": 4
+          },
+          {
+            "file": "lighthouse-kontakti-prod-mobile-run5.json",
+            "finalUrl": "https://darivreme.com/za-nas/",
+            "requestedUrl": "https://darivreme.com/kontakti/",
+            "fetchTime": "2026-12-07T13:00:09.413Z",
+            "lhVersion": "12.8.2",
+            "perf": 82,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 1516,
+            "lcp_ms": 4714,
+            "cls": 0,
+            "tbt_ms": 108,
+            "si_ms": 2739,
+            "tti_ms": 5952,
+            "unused_css_ms": 150,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 750,
+            "unused_js_bytes": 236073,
+            "render_blocking_ms": 344,
+            "bootup_time_ms": 575,
+            "total_bytes": 1898159,
+            "main_thread_ms": 1199,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 72,
+                "main_thread_ms": 179,
+                "transfer_bytes": 183346
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43205
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.74,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 72,
+            "run_idx": 5
+          }
+        ],
+        "summary": {
+          "perf": {
+            "n": 5,
+            "median": 83,
+            "min": 82,
+            "max": 92,
+            "p25": 82,
+            "p75": 89
+          },
+          "a11y": {
+            "n": 5,
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "bp": {
+            "n": 5,
+            "median": 100,
+            "min": 96,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "seo": {
+            "n": 5,
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "fcp_ms": {
+            "n": 5,
+            "median": 1517,
+            "min": 1516,
+            "max": 1775,
+            "p25": 1517,
+            "p75": 1517
+          },
+          "lcp_ms": {
+            "n": 5,
+            "median": 4262,
+            "min": 3092,
+            "max": 4714,
+            "p25": 3543,
+            "p75": 4709
+          },
+          "cls": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          },
+          "tbt_ms": {
+            "n": 5,
+            "median": 108,
+            "min": 75,
+            "max": 109,
+            "p25": 103,
+            "p75": 108
+          },
+          "si_ms": {
+            "n": 5,
+            "median": 2743,
+            "min": 2689,
+            "max": 3599,
+            "p25": 2739,
+            "p75": 3574
+          },
+          "tti_ms": {
+            "n": 5,
+            "median": 5989,
+            "min": 5943,
+            "max": 6572,
+            "p25": 5952,
+            "p75": 6001
+          },
+          "unused_css_ms": {
+            "n": 5,
+            "median": 150,
+            "min": 0,
+            "max": 150,
+            "p25": 150,
+            "p75": 150
+          },
+          "unused_css_bytes": {
+            "n": 5,
+            "median": 13880,
+            "min": 13880,
+            "max": 13880,
+            "p25": 13880,
+            "p75": 13880
+          },
+          "unused_js_ms": {
+            "n": 5,
+            "median": 750,
+            "min": 0,
+            "max": 860,
+            "p25": 0,
+            "p75": 750
+          },
+          "unused_js_bytes": {
+            "n": 5,
+            "median": 236073,
+            "min": 233900,
+            "max": 236106,
+            "p25": 235486,
+            "p75": 236106
+          },
+          "render_blocking_ms": {
+            "n": 5,
+            "median": 348,
+            "min": 342,
+            "max": 572,
+            "p25": 344,
+            "p75": 354
+          },
+          "bootup_time_ms": {
+            "n": 5,
+            "median": 573,
+            "min": 556,
+            "max": 584,
+            "p25": 572,
+            "p75": 575
+          },
+          "total_bytes": {
+            "n": 5,
+            "median": 1898159,
+            "min": 1898159,
+            "max": 2165634,
+            "p25": 1898159,
+            "p75": 1898159
+          },
+          "main_thread_ms": {
+            "n": 5,
+            "median": 1199,
+            "min": 1147,
+            "max": 1215,
+            "p25": 1184,
+            "p75": 1210
+          },
+          "third_party_blocking_ms": {
+            "n": 5,
+            "median": 72,
+            "min": 69,
+            "max": 81,
+            "p25": 72,
+            "p75": 74
+          }
+        }
+      },
+      "desktop": {
+        "n_attempted": 5,
+        "n_valid": 4,
+        "n_captcha": 1,
+        "n_no_perf": 0,
+        "runs": [
+          {
+            "captcha": true,
+            "captcha_via": "finalUrl",
+            "finalUrl": "https://darivreme.com/.well-known/sgcaptcha/?r=%2Fkontakti%2F&y=ipc:3.42.157.113:1796648368.765",
+            "requestedUrl": "https://darivreme.com/kontakti/",
+            "file": "lighthouse-kontakti-prod-desktop-run1.json",
+            "run_idx": 1
+          },
+          {
+            "file": "lighthouse-kontakti-prod-desktop-run2.json",
+            "finalUrl": "https://darivreme.com/za-nas/",
+            "requestedUrl": "https://darivreme.com/kontakti/",
+            "fetchTime": "2026-12-07T12:59:46.624Z",
+            "lhVersion": "12.8.2",
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 92,
+            "fcp_ms": 418,
+            "lcp_ms": 1048,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 1061,
+            "tti_ms": 1048,
+            "unused_css_ms": 40,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 120,
+            "unused_js_bytes": 236094,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 75,
+            "total_bytes": 1674971,
+            "main_thread_ms": 303,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 43,
+                "transfer_bytes": 183347
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43205
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.23,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 2
+          },
+          {
+            "file": "lighthouse-kontakti-prod-desktop-run3.json",
+            "finalUrl": "https://darivreme.com/za-nas/",
+            "requestedUrl": "https://darivreme.com/kontakti/",
+            "fetchTime": "2026-12-07T12:59:59.774Z",
+            "lhVersion": "12.8.2",
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 92,
+            "fcp_ms": 416,
+            "lcp_ms": 1050,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 1081,
+            "tti_ms": 1050,
+            "unused_css_ms": 40,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 120,
+            "unused_js_bytes": 235475,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 127,
+            "total_bytes": 1674965,
+            "main_thread_ms": 319,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 52,
+                "transfer_bytes": 183341
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43205
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.25,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 3
+          },
+          {
+            "file": "lighthouse-kontakti-prod-desktop-run4.json",
+            "finalUrl": "https://darivreme.com/za-nas/",
+            "requestedUrl": "https://darivreme.com/kontakti/",
+            "fetchTime": "2026-12-07T13:00:13.210Z",
+            "lhVersion": "12.8.2",
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 92,
+            "fcp_ms": 426,
+            "lcp_ms": 1009,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 1071,
+            "tti_ms": 1009,
+            "unused_css_ms": 0,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 160,
+            "unused_js_bytes": 236096,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 75,
+            "total_bytes": 1674970,
+            "main_thread_ms": 318,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 44,
+                "transfer_bytes": 183346
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43205
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.27,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 4
+          },
+          {
+            "file": "lighthouse-kontakti-prod-desktop-run5.json",
+            "finalUrl": "https://darivreme.com/za-nas/",
+            "requestedUrl": "https://darivreme.com/kontakti/",
+            "fetchTime": "2026-12-07T13:00:26.370Z",
+            "lhVersion": "12.8.2",
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 92,
+            "fcp_ms": 426,
+            "lcp_ms": 1047,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 1090,
+            "tti_ms": 1047,
+            "unused_css_ms": 0,
+            "unused_css_bytes": 13880,
+            "unused_js_ms": 130,
+            "unused_js_bytes": 236143,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 72,
+            "total_bytes": 1675025,
+            "main_thread_ms": 312,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 45,
+                "transfer_bytes": 183401
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 43205
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.21,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 5
+          }
+        ],
+        "summary": {
+          "perf": {
+            "n": 4,
+            "median": 98,
+            "min": 98,
+            "max": 98,
+            "p25": 98,
+            "p75": 98
+          },
+          "a11y": {
+            "n": 4,
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "bp": {
+            "n": 4,
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "seo": {
+            "n": 4,
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "p25": 92,
+            "p75": 92
+          },
+          "fcp_ms": {
+            "n": 4,
+            "median": 422,
+            "min": 416,
+            "max": 426,
+            "p25": 418,
+            "p75": 426
+          },
+          "lcp_ms": {
+            "n": 4,
+            "median": 1048,
+            "min": 1009,
+            "max": 1050,
+            "p25": 1038,
+            "p75": 1049
+          },
+          "cls": {
+            "n": 4,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          },
+          "tbt_ms": {
+            "n": 4,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          },
+          "si_ms": {
+            "n": 4,
+            "median": 1076,
+            "min": 1061,
+            "max": 1090,
+            "p25": 1069,
+            "p75": 1083
+          },
+          "tti_ms": {
+            "n": 4,
+            "median": 1048,
+            "min": 1009,
+            "max": 1050,
+            "p25": 1038,
+            "p75": 1049
+          },
+          "unused_css_ms": {
+            "n": 4,
+            "median": 20,
+            "min": 0,
+            "max": 40,
+            "p25": 0,
+            "p75": 40
+          },
+          "unused_css_bytes": {
+            "n": 4,
+            "median": 13880,
+            "min": 13880,
+            "max": 13880,
+            "p25": 13880,
+            "p75": 13880
+          },
+          "unused_js_ms": {
+            "n": 4,
+            "median": 125,
+            "min": 120,
+            "max": 160,
+            "p25": 120,
+            "p75": 138
+          },
+          "unused_js_bytes": {
+            "n": 4,
+            "median": 236095,
+            "min": 235475,
+            "max": 236143,
+            "p25": 235939,
+            "p75": 236108
+          },
+          "render_blocking_ms": {
+            "n": 4,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          },
+          "bootup_time_ms": {
+            "n": 4,
+            "median": 75,
+            "min": 72,
+            "max": 127,
+            "p25": 74,
+            "p75": 88
+          },
+          "total_bytes": {
+            "n": 4,
+            "median": 1674971,
+            "min": 1674965,
+            "max": 1675025,
+            "p25": 1674969,
+            "p75": 1674985
+          },
+          "main_thread_ms": {
+            "n": 4,
+            "median": 315,
+            "min": 303,
+            "max": 319,
+            "p25": 310,
+            "p75": 318
+          },
+          "third_party_blocking_ms": {
+            "n": 4,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          }
+        }
+      }
+    },
+    "shop": {
+      "url": "https://darivreme.com/shop/",
+      "mobile": {
+        "n_attempted": 4,
+        "n_valid": 3,
+        "n_captcha": 1,
+        "n_no_perf": 0,
+        "runs": [
+          {
+            "captcha": true,
+            "captcha_via": "finalUrl",
+            "finalUrl": "https://darivreme.com/.well-known/sgcaptcha/?r=%2Fshop%2F&y=ipc:3.41.210.70:1796648349.643",
+            "requestedUrl": "https://darivreme.com/shop/",
+            "file": "lighthouse-shop-prod-mobile-run1.json",
+            "run_idx": 1
+          },
+          {
+            "file": "lighthouse-shop-prod-mobile-run2.json",
+            "finalUrl": "https://darivreme.com/shop/",
+            "requestedUrl": "https://darivreme.com/shop/",
+            "fetchTime": "2026-12-07T12:59:29.315Z",
+            "lhVersion": "12.8.2",
+            "perf": 72,
+            "a11y": 93,
+            "bp": 100,
+            "seo": 92,
+            "fcp_ms": 2439,
+            "lcp_ms": 6864,
+            "cls": 0.05,
+            "tbt_ms": 120,
+            "si_ms": 2439,
+            "tti_ms": 8421,
+            "unused_css_ms": 750,
+            "unused_css_bytes": 152712,
+            "unused_js_ms": 300,
+            "unused_js_bytes": 309032,
+            "render_blocking_ms": 1147,
+            "bootup_time_ms": 688,
+            "total_bytes": 2206565,
+            "main_thread_ms": 2041,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 94,
+                "main_thread_ms": 238,
+                "transfer_bytes": 183351
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 2.39,
+                "transfer_bytes": 123268
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 1.12,
+                "transfer_bytes": 1218
+              }
+            ],
+            "third_party_blocking_ms": 94,
+            "run_idx": 2
+          },
+          {
+            "file": "lighthouse-shop-prod-mobile-run3.json",
+            "finalUrl": "https://darivreme.com/shop/",
+            "requestedUrl": "https://darivreme.com/shop/",
+            "fetchTime": "2026-12-07T12:59:45.431Z",
+            "lhVersion": "12.8.2",
+            "perf": 73,
+            "a11y": 93,
+            "bp": 100,
+            "seo": 92,
+            "fcp_ms": 3085,
+            "lcp_ms": 5375,
+            "cls": 0.06,
+            "tbt_ms": 95,
+            "si_ms": 3085,
+            "tti_ms": 9032,
+            "unused_css_ms": 750,
+            "unused_css_bytes": 152712,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 309073,
+            "render_blocking_ms": 1724,
+            "bootup_time_ms": 634,
+            "total_bytes": 2206562,
+            "main_thread_ms": 1914,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 69,
+                "main_thread_ms": 177,
+                "transfer_bytes": 183348
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 7,
+                "transfer_bytes": 123268
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.68,
+                "transfer_bytes": 1218
+              }
+            ],
+            "third_party_blocking_ms": 69,
+            "run_idx": 3
+          },
+          {
+            "file": "lighthouse-shop-prod-mobile-run5.json",
+            "finalUrl": "https://darivreme.com/shop/",
+            "requestedUrl": "https://darivreme.com/shop/",
+            "fetchTime": "2026-12-07T13:00:23.532Z",
+            "lhVersion": "12.8.2",
+            "perf": 75,
+            "a11y": 93,
+            "bp": 100,
+            "seo": 92,
+            "fcp_ms": 2413,
+            "lcp_ms": 5382,
+            "cls": 0.06,
+            "tbt_ms": 98,
+            "si_ms": 2800,
+            "tti_ms": 8836,
+            "unused_css_ms": 750,
+            "unused_css_bytes": 152712,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 309120,
+            "render_blocking_ms": 1148,
+            "bootup_time_ms": 659,
+            "total_bytes": 2206616,
+            "main_thread_ms": 2031,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 70,
+                "main_thread_ms": 178,
+                "transfer_bytes": 183403
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 2.14,
+                "transfer_bytes": 123267
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.7,
+                "transfer_bytes": 1218
+              }
+            ],
+            "third_party_blocking_ms": 70,
+            "run_idx": 5
+          }
+        ],
+        "summary": {
+          "perf": {
+            "n": 3,
+            "median": 73,
+            "min": 72,
+            "max": 75,
+            "p25": 73,
+            "p75": 74
+          },
+          "a11y": {
+            "n": 3,
+            "median": 93,
+            "min": 93,
+            "max": 93,
+            "p25": 93,
+            "p75": 93
+          },
+          "bp": {
+            "n": 3,
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "seo": {
+            "n": 3,
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "p25": 92,
+            "p75": 92
+          },
+          "fcp_ms": {
+            "n": 3,
+            "median": 2439,
+            "min": 2413,
+            "max": 3085,
+            "p25": 2426,
+            "p75": 2762
+          },
+          "lcp_ms": {
+            "n": 3,
+            "median": 5382,
+            "min": 5375,
+            "max": 6864,
+            "p25": 5379,
+            "p75": 6123
+          },
+          "cls": {
+            "n": 3,
+            "median": 0.06,
+            "min": 0.05,
+            "max": 0.06,
+            "p25": 0.06,
+            "p75": 0.06
+          },
+          "tbt_ms": {
+            "n": 3,
+            "median": 98,
+            "min": 95,
+            "max": 120,
+            "p25": 97,
+            "p75": 109
+          },
+          "si_ms": {
+            "n": 3,
+            "median": 2800,
+            "min": 2439,
+            "max": 3085,
+            "p25": 2620,
+            "p75": 2943
+          },
+          "tti_ms": {
+            "n": 3,
+            "median": 8836,
+            "min": 8421,
+            "max": 9032,
+            "p25": 8629,
+            "p75": 8934
+          },
+          "unused_css_ms": {
+            "n": 3,
+            "median": 750,
+            "min": 750,
+            "max": 750,
+            "p25": 750,
+            "p75": 750
+          },
+          "unused_css_bytes": {
+            "n": 3,
+            "median": 152712,
+            "min": 152712,
+            "max": 152712,
+            "p25": 152712,
+            "p75": 152712
+          },
+          "unused_js_ms": {
+            "n": 3,
+            "median": 0,
+            "min": 0,
+            "max": 300,
+            "p25": 0,
+            "p75": 150
+          },
+          "unused_js_bytes": {
+            "n": 3,
+            "median": 309073,
+            "min": 309032,
+            "max": 309120,
+            "p25": 309053,
+            "p75": 309097
+          },
+          "render_blocking_ms": {
+            "n": 3,
+            "median": 1148,
+            "min": 1147,
+            "max": 1724,
+            "p25": 1148,
+            "p75": 1436
+          },
+          "bootup_time_ms": {
+            "n": 3,
+            "median": 659,
+            "min": 634,
+            "max": 688,
+            "p25": 647,
+            "p75": 674
+          },
+          "total_bytes": {
+            "n": 3,
+            "median": 2206565,
+            "min": 2206562,
+            "max": 2206616,
+            "p25": 2206564,
+            "p75": 2206591
+          },
+          "main_thread_ms": {
+            "n": 3,
+            "median": 2031,
+            "min": 1914,
+            "max": 2041,
+            "p25": 1973,
+            "p75": 2036
+          },
+          "third_party_blocking_ms": {
+            "n": 3,
+            "median": 70,
+            "min": 69,
+            "max": 94,
+            "p25": 70,
+            "p75": 82
+          }
+        }
+      },
+      "desktop": {
+        "n_attempted": 5,
+        "n_valid": 5,
+        "n_captcha": 0,
+        "n_no_perf": 0,
+        "runs": [
+          {
+            "file": "lighthouse-shop-prod-desktop-run1.json",
+            "finalUrl": "https://darivreme.com/shop/",
+            "requestedUrl": "https://darivreme.com/shop/",
+            "fetchTime": "2026-12-07T12:59:09.302Z",
+            "lhVersion": "12.8.2",
+            "perf": 98,
+            "a11y": 93,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 537,
+            "lcp_ms": 1107,
+            "cls": 0.01,
+            "tbt_ms": 0,
+            "si_ms": 1120,
+            "tti_ms": 1107,
+            "unused_css_ms": 150,
+            "unused_css_bytes": 152712,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 306530,
+            "render_blocking_ms": 174,
+            "bootup_time_ms": 205,
+            "total_bytes": 2850790,
+            "main_thread_ms": 673,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 55,
+                "transfer_bytes": 183605
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.65,
+                "transfer_bytes": 124393
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.23,
+                "transfer_bytes": 1217
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 546
+              },
+              {
+                "entity": "Google Analytics",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 0
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 1
+          },
+          {
+            "file": "lighthouse-shop-prod-desktop-run2.json",
+            "finalUrl": "https://darivreme.com/shop/",
+            "requestedUrl": "https://darivreme.com/shop/",
+            "fetchTime": "2026-12-07T12:59:28.141Z",
+            "lhVersion": "12.8.2",
+            "perf": 96,
+            "a11y": 93,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 734,
+            "lcp_ms": 1294,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 1043,
+            "tti_ms": 1294,
+            "unused_css_ms": 160,
+            "unused_css_bytes": 152712,
+            "unused_js_ms": 80,
+            "unused_js_bytes": 308474,
+            "render_blocking_ms": 409,
+            "bootup_time_ms": 144,
+            "total_bytes": 2848790,
+            "main_thread_ms": 628,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 91,
+                "transfer_bytes": 183353
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.68,
+                "transfer_bytes": 123268
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.21,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 2
+          },
+          {
+            "file": "lighthouse-shop-prod-desktop-run3.json",
+            "finalUrl": "https://darivreme.com/shop/",
+            "requestedUrl": "https://darivreme.com/shop/",
+            "fetchTime": "2026-12-07T12:59:45.020Z",
+            "lhVersion": "12.8.2",
+            "perf": 94,
+            "a11y": 93,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 734,
+            "lcp_ms": 1514,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 1043,
+            "tti_ms": 1536,
+            "unused_css_ms": 160,
+            "unused_css_bytes": 152712,
+            "unused_js_ms": 40,
+            "unused_js_bytes": 308962,
+            "render_blocking_ms": 423,
+            "bootup_time_ms": 143,
+            "total_bytes": 2848784,
+            "main_thread_ms": 605,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 83,
+                "transfer_bytes": 183347
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 2.53,
+                "transfer_bytes": 123268
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.23,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 3
+          },
+          {
+            "file": "lighthouse-shop-prod-desktop-run4.json",
+            "finalUrl": "https://darivreme.com/shop/",
+            "requestedUrl": "https://darivreme.com/shop/",
+            "fetchTime": "2026-12-07T13:00:01.756Z",
+            "lhVersion": "12.8.2",
+            "perf": 96,
+            "a11y": 93,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 614,
+            "lcp_ms": 1294,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 1027,
+            "tti_ms": 1294,
+            "unused_css_ms": 160,
+            "unused_css_bytes": 152712,
+            "unused_js_ms": 80,
+            "unused_js_bytes": 308359,
+            "render_blocking_ms": 301,
+            "bootup_time_ms": 217,
+            "total_bytes": 2848784,
+            "main_thread_ms": 623,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 97,
+                "transfer_bytes": 183347
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.65,
+                "transfer_bytes": 123268
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.21,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 4
+          },
+          {
+            "file": "lighthouse-shop-prod-desktop-run5.json",
+            "finalUrl": "https://darivreme.com/shop/",
+            "requestedUrl": "https://darivreme.com/shop/",
+            "fetchTime": "2026-12-07T13:00:18.471Z",
+            "lhVersion": "12.8.2",
+            "perf": 95,
+            "a11y": 93,
+            "bp": 100,
+            "seo": 100,
+            "fcp_ms": 734,
+            "lcp_ms": 1379,
+            "cls": 0,
+            "tbt_ms": 0,
+            "si_ms": 1023,
+            "tti_ms": 1387,
+            "unused_css_ms": 120,
+            "unused_css_bytes": 152712,
+            "unused_js_ms": 80,
+            "unused_js_bytes": 308995,
+            "render_blocking_ms": 409,
+            "bootup_time_ms": 203,
+            "total_bytes": 2848784,
+            "main_thread_ms": 606,
+            "third_parties": [
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 87,
+                "transfer_bytes": 183347
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.83,
+                "transfer_bytes": 123268
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.19,
+                "transfer_bytes": 1217
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 5
+          }
+        ],
+        "summary": {
+          "perf": {
+            "n": 5,
+            "median": 96,
+            "min": 94,
+            "max": 98,
+            "p25": 95,
+            "p75": 96
+          },
+          "a11y": {
+            "n": 5,
+            "median": 93,
+            "min": 93,
+            "max": 93,
+            "p25": 93,
+            "p75": 93
+          },
+          "bp": {
+            "n": 5,
+            "median": 100,
+            "min": 96,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "seo": {
+            "n": 5,
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "fcp_ms": {
+            "n": 5,
+            "median": 734,
+            "min": 537,
+            "max": 734,
+            "p25": 614,
+            "p75": 734
+          },
+          "lcp_ms": {
+            "n": 5,
+            "median": 1294,
+            "min": 1107,
+            "max": 1514,
+            "p25": 1294,
+            "p75": 1379
+          },
+          "cls": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 0.01,
+            "p25": 0,
+            "p75": 0
+          },
+          "tbt_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          },
+          "si_ms": {
+            "n": 5,
+            "median": 1043,
+            "min": 1023,
+            "max": 1120,
+            "p25": 1027,
+            "p75": 1043
+          },
+          "tti_ms": {
+            "n": 5,
+            "median": 1294,
+            "min": 1107,
+            "max": 1536,
+            "p25": 1294,
+            "p75": 1387
+          },
+          "unused_css_ms": {
+            "n": 5,
+            "median": 160,
+            "min": 120,
+            "max": 160,
+            "p25": 150,
+            "p75": 160
+          },
+          "unused_css_bytes": {
+            "n": 5,
+            "median": 152712,
+            "min": 152712,
+            "max": 152712,
+            "p25": 152712,
+            "p75": 152712
+          },
+          "unused_js_ms": {
+            "n": 5,
+            "median": 80,
+            "min": 0,
+            "max": 80,
+            "p25": 40,
+            "p75": 80
+          },
+          "unused_js_bytes": {
+            "n": 5,
+            "median": 308474,
+            "min": 306530,
+            "max": 308995,
+            "p25": 308359,
+            "p75": 308962
+          },
+          "render_blocking_ms": {
+            "n": 5,
+            "median": 409,
+            "min": 174,
+            "max": 423,
+            "p25": 301,
+            "p75": 409
+          },
+          "bootup_time_ms": {
+            "n": 5,
+            "median": 203,
+            "min": 143,
+            "max": 217,
+            "p25": 144,
+            "p75": 205
+          },
+          "total_bytes": {
+            "n": 5,
+            "median": 2848784,
+            "min": 2848784,
+            "max": 2850790,
+            "p25": 2848784,
+            "p75": 2848790
+          },
+          "main_thread_ms": {
+            "n": 5,
+            "median": 623,
+            "min": 605,
+            "max": 673,
+            "p25": 606,
+            "p75": 628
+          },
+          "third_party_blocking_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "p25": 0,
+            "p75": 0
+          }
+        }
+      }
+    },
+    "vendor": {
+      "url": "https://darivreme.com/robert-zhelyazkov/",
+      "mobile": {
+        "n_attempted": 5,
+        "n_valid": 5,
+        "n_captcha": 0,
+        "n_no_perf": 0,
+        "runs": [
+          {
+            "file": "lighthouse-vendor-prod-mobile-run1.json",
+            "finalUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "requestedUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "fetchTime": "2026-12-07T12:58:52.873Z",
+            "lhVersion": "12.8.2",
+            "perf": 42,
+            "a11y": 90,
+            "bp": 93,
+            "seo": 100,
+            "fcp_ms": 4528,
+            "lcp_ms": 6513,
+            "cls": 0.01,
+            "tbt_ms": 968,
+            "si_ms": 5919,
+            "tti_ms": 23323,
+            "unused_css_ms": 760,
+            "unused_css_bytes": 266094,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 1062177,
+            "render_blocking_ms": 2775,
+            "bootup_time_ms": 2837,
+            "total_bytes": 18581667,
+            "main_thread_ms": 5751,
+            "third_parties": [
+              {
+                "entity": "YouTube",
+                "blocking_ms": 627,
+                "main_thread_ms": 1419,
+                "transfer_bytes": 1149158
+              },
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 154,
+                "main_thread_ms": 267,
+                "transfer_bytes": 183608
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 48,
+                "main_thread_ms": 97,
+                "transfer_bytes": 25683
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 97357
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 1.27,
+                "transfer_bytes": 1288
+              },
+              {
+                "entity": "Google/Doubleclick Ads",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.84,
+                "transfer_bytes": 1218
+              },
+              {
+                "entity": "Google Analytics",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 0
+              }
+            ],
+            "third_party_blocking_ms": 829,
+            "run_idx": 1
+          },
+          {
+            "file": "lighthouse-vendor-prod-mobile-run2.json",
+            "finalUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "requestedUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "fetchTime": "2026-12-07T12:59:13.260Z",
+            "lhVersion": "12.8.2",
+            "perf": 49,
+            "a11y": 90,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 3353,
+            "lcp_ms": 5270,
+            "cls": 0.01,
+            "tbt_ms": 821,
+            "si_ms": 6526,
+            "tti_ms": 22165,
+            "unused_css_ms": 900,
+            "unused_css_bytes": 266099,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 1064952,
+            "render_blocking_ms": 1886,
+            "bootup_time_ms": 2784,
+            "total_bytes": 18569055,
+            "main_thread_ms": 5781,
+            "third_parties": [
+              {
+                "entity": "YouTube",
+                "blocking_ms": 632,
+                "main_thread_ms": 1434,
+                "transfer_bytes": 1140846
+              },
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 164,
+                "main_thread_ms": 275,
+                "transfer_bytes": 183348
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 39,
+                "main_thread_ms": 88,
+                "transfer_bytes": 25485
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 96786
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.94,
+                "transfer_bytes": 1288
+              },
+              {
+                "entity": "Google/Doubleclick Ads",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.57,
+                "transfer_bytes": 292
+              }
+            ],
+            "third_party_blocking_ms": 835,
+            "run_idx": 2
+          },
+          {
+            "file": "lighthouse-vendor-prod-mobile-run3.json",
+            "finalUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "requestedUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "fetchTime": "2026-12-07T12:59:32.826Z",
+            "lhVersion": "12.8.2",
+            "perf": 45,
+            "a11y": 90,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 3253,
+            "lcp_ms": 6016,
+            "cls": 0.01,
+            "tbt_ms": 1077,
+            "si_ms": 5744,
+            "tti_ms": 22192,
+            "unused_css_ms": 750,
+            "unused_css_bytes": 266094,
+            "unused_js_ms": 450,
+            "unused_js_bytes": 1064844,
+            "render_blocking_ms": 1816,
+            "bootup_time_ms": 2825,
+            "total_bytes": 18568840,
+            "main_thread_ms": 6860,
+            "third_parties": [
+              {
+                "entity": "YouTube",
+                "blocking_ms": 648,
+                "main_thread_ms": 1416,
+                "transfer_bytes": 1141136
+              },
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 250,
+                "main_thread_ms": 376,
+                "transfer_bytes": 183348
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 40,
+                "main_thread_ms": 88,
+                "transfer_bytes": 25018
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 96786
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.8,
+                "transfer_bytes": 1288
+              },
+              {
+                "entity": "Google/Doubleclick Ads",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.56,
+                "transfer_bytes": 292
+              }
+            ],
+            "third_party_blocking_ms": 938,
+            "run_idx": 3
+          },
+          {
+            "file": "lighthouse-vendor-prod-mobile-run4.json",
+            "finalUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "requestedUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "fetchTime": "2026-12-07T12:59:51.277Z",
+            "lhVersion": "12.8.2",
+            "perf": 48,
+            "a11y": 90,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 2977,
+            "lcp_ms": 5703,
+            "cls": 0.01,
+            "tbt_ms": 862,
+            "si_ms": 6161,
+            "tti_ms": 22038,
+            "unused_css_ms": 900,
+            "unused_css_bytes": 266094,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 1064997,
+            "render_blocking_ms": 1510,
+            "bootup_time_ms": 2876,
+            "total_bytes": 18569171,
+            "main_thread_ms": 5853,
+            "third_parties": [
+              {
+                "entity": "YouTube",
+                "blocking_ms": 712,
+                "main_thread_ms": 1490,
+                "transfer_bytes": 1141468
+              },
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 147,
+                "main_thread_ms": 258,
+                "transfer_bytes": 183348
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 45,
+                "main_thread_ms": 93,
+                "transfer_bytes": 25018
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 96786
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.9,
+                "transfer_bytes": 1288
+              },
+              {
+                "entity": "Google/Doubleclick Ads",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.57,
+                "transfer_bytes": 291
+              }
+            ],
+            "third_party_blocking_ms": 904,
+            "run_idx": 4
+          },
+          {
+            "file": "lighthouse-vendor-prod-mobile-run5.json",
+            "finalUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "requestedUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "fetchTime": "2026-12-07T13:00:09.866Z",
+            "lhVersion": "12.8.2",
+            "perf": 45,
+            "a11y": 90,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 4215,
+            "lcp_ms": 6165,
+            "cls": 0.01,
+            "tbt_ms": 935,
+            "si_ms": 5218,
+            "tti_ms": 22120,
+            "unused_css_ms": 750,
+            "unused_css_bytes": 266094,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 1065140,
+            "render_blocking_ms": 2808,
+            "bootup_time_ms": 2803,
+            "total_bytes": 18569075,
+            "main_thread_ms": 5688,
+            "third_parties": [
+              {
+                "entity": "YouTube",
+                "blocking_ms": 719,
+                "main_thread_ms": 1456,
+                "transfer_bytes": 1141372
+              },
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 166,
+                "main_thread_ms": 276,
+                "transfer_bytes": 183348
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 48,
+                "main_thread_ms": 96,
+                "transfer_bytes": 25017
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 96786
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.84,
+                "transfer_bytes": 1288
+              },
+              {
+                "entity": "Google/Doubleclick Ads",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.79,
+                "transfer_bytes": 292
+              }
+            ],
+            "third_party_blocking_ms": 933,
+            "run_idx": 5
+          }
+        ],
+        "summary": {
+          "perf": {
+            "n": 5,
+            "median": 45,
+            "min": 42,
+            "max": 49,
+            "p25": 45,
+            "p75": 48
+          },
+          "a11y": {
+            "n": 5,
+            "median": 90,
+            "min": 90,
+            "max": 90,
+            "p25": 90,
+            "p75": 90
+          },
+          "bp": {
+            "n": 5,
+            "median": 96,
+            "min": 93,
+            "max": 96,
+            "p25": 96,
+            "p75": 96
+          },
+          "seo": {
+            "n": 5,
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "fcp_ms": {
+            "n": 5,
+            "median": 3353,
+            "min": 2977,
+            "max": 4528,
+            "p25": 3253,
+            "p75": 4215
+          },
+          "lcp_ms": {
+            "n": 5,
+            "median": 6016,
+            "min": 5270,
+            "max": 6513,
+            "p25": 5703,
+            "p75": 6165
+          },
+          "cls": {
+            "n": 5,
+            "median": 0.01,
+            "min": 0.01,
+            "max": 0.01,
+            "p25": 0.01,
+            "p75": 0.01
+          },
+          "tbt_ms": {
+            "n": 5,
+            "median": 935,
+            "min": 821,
+            "max": 1077,
+            "p25": 862,
+            "p75": 968
+          },
+          "si_ms": {
+            "n": 5,
+            "median": 5919,
+            "min": 5218,
+            "max": 6526,
+            "p25": 5744,
+            "p75": 6161
+          },
+          "tti_ms": {
+            "n": 5,
+            "median": 22165,
+            "min": 22038,
+            "max": 23323,
+            "p25": 22120,
+            "p75": 22192
+          },
+          "unused_css_ms": {
+            "n": 5,
+            "median": 760,
+            "min": 750,
+            "max": 900,
+            "p25": 750,
+            "p75": 900
+          },
+          "unused_css_bytes": {
+            "n": 5,
+            "median": 266094,
+            "min": 266094,
+            "max": 266099,
+            "p25": 266094,
+            "p75": 266094
+          },
+          "unused_js_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 450,
+            "p25": 0,
+            "p75": 0
+          },
+          "unused_js_bytes": {
+            "n": 5,
+            "median": 1064952,
+            "min": 1062177,
+            "max": 1065140,
+            "p25": 1064844,
+            "p75": 1064997
+          },
+          "render_blocking_ms": {
+            "n": 5,
+            "median": 1886,
+            "min": 1510,
+            "max": 2808,
+            "p25": 1816,
+            "p75": 2775
+          },
+          "bootup_time_ms": {
+            "n": 5,
+            "median": 2825,
+            "min": 2784,
+            "max": 2876,
+            "p25": 2803,
+            "p75": 2837
+          },
+          "total_bytes": {
+            "n": 5,
+            "median": 18569075,
+            "min": 18568840,
+            "max": 18581667,
+            "p25": 18569055,
+            "p75": 18569171
+          },
+          "main_thread_ms": {
+            "n": 5,
+            "median": 5781,
+            "min": 5688,
+            "max": 6860,
+            "p25": 5751,
+            "p75": 5853
+          },
+          "third_party_blocking_ms": {
+            "n": 5,
+            "median": 904,
+            "min": 829,
+            "max": 938,
+            "p25": 835,
+            "p75": 933
+          }
+        }
+      },
+      "desktop": {
+        "n_attempted": 5,
+        "n_valid": 5,
+        "n_captcha": 0,
+        "n_no_perf": 0,
+        "runs": [
+          {
+            "file": "lighthouse-vendor-prod-desktop-run1.json",
+            "finalUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "requestedUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "fetchTime": "2026-12-07T12:58:48.807Z",
+            "lhVersion": "12.8.2",
+            "perf": 94,
+            "a11y": 90,
+            "bp": 93,
+            "seo": 100,
+            "fcp_ms": 928,
+            "lcp_ms": 1157,
+            "cls": 0.05,
+            "tbt_ms": 0,
+            "si_ms": 1687,
+            "tti_ms": 1160,
+            "unused_css_ms": 70,
+            "unused_css_bytes": 266108,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 1062069,
+            "render_blocking_ms": 168,
+            "bootup_time_ms": 398,
+            "total_bytes": 3446466,
+            "main_thread_ms": 1149,
+            "third_parties": [
+              {
+                "entity": "YouTube",
+                "blocking_ms": 0,
+                "main_thread_ms": 260,
+                "transfer_bytes": 1149202
+              },
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 52,
+                "transfer_bytes": 183657
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 119561
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 0,
+                "main_thread_ms": 18,
+                "transfer_bytes": 25695
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.3,
+                "transfer_bytes": 1368
+              },
+              {
+                "entity": "Google/Doubleclick Ads",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.16,
+                "transfer_bytes": 1218
+              },
+              {
+                "entity": "Google Analytics",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 0
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 1
+          },
+          {
+            "file": "lighthouse-vendor-prod-desktop-run2.json",
+            "finalUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "requestedUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "fetchTime": "2026-12-07T12:59:06.462Z",
+            "lhVersion": "12.8.2",
+            "perf": 92,
+            "a11y": 90,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 657,
+            "lcp_ms": 1643,
+            "cls": 0.05,
+            "tbt_ms": 42,
+            "si_ms": 1421,
+            "tti_ms": 3580,
+            "unused_css_ms": 120,
+            "unused_css_bytes": 266108,
+            "unused_js_ms": 80,
+            "unused_js_bytes": 1064797,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 383,
+            "total_bytes": 3436590,
+            "main_thread_ms": 1260,
+            "third_parties": [
+              {
+                "entity": "YouTube",
+                "blocking_ms": 6,
+                "main_thread_ms": 273,
+                "transfer_bytes": 1141343
+              },
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 54,
+                "transfer_bytes": 183348
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 118978
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 0,
+                "main_thread_ms": 22,
+                "transfer_bytes": 25497
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.24,
+                "transfer_bytes": 1368
+              },
+              {
+                "entity": "Google/Doubleclick Ads",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.17,
+                "transfer_bytes": 292
+              }
+            ],
+            "third_party_blocking_ms": 6,
+            "run_idx": 2
+          },
+          {
+            "file": "lighthouse-vendor-prod-desktop-run3.json",
+            "finalUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "requestedUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "fetchTime": "2026-12-07T12:59:22.346Z",
+            "lhVersion": "12.8.2",
+            "perf": 89,
+            "a11y": 90,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 600,
+            "lcp_ms": 1906,
+            "cls": 0.05,
+            "tbt_ms": 0,
+            "si_ms": 1510,
+            "tti_ms": 1906,
+            "unused_css_ms": 120,
+            "unused_css_bytes": 266108,
+            "unused_js_ms": 320,
+            "unused_js_bytes": 1064844,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 309,
+            "total_bytes": 3435934,
+            "main_thread_ms": 1059,
+            "third_parties": [
+              {
+                "entity": "YouTube",
+                "blocking_ms": 0,
+                "main_thread_ms": 248,
+                "transfer_bytes": 1141149
+              },
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 46,
+                "transfer_bytes": 183353
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 118978
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 0,
+                "main_thread_ms": 18,
+                "transfer_bytes": 25030
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.29,
+                "transfer_bytes": 1368
+              },
+              {
+                "entity": "Google/Doubleclick Ads",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.17,
+                "transfer_bytes": 292
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 3
+          },
+          {
+            "file": "lighthouse-vendor-prod-desktop-run4.json",
+            "finalUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "requestedUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "fetchTime": "2026-12-07T12:59:37.936Z",
+            "lhVersion": "12.8.2",
+            "perf": 96,
+            "a11y": 90,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 755,
+            "lcp_ms": 1021,
+            "cls": 0.05,
+            "tbt_ms": 0,
+            "si_ms": 1593,
+            "tti_ms": 1021,
+            "unused_css_ms": 160,
+            "unused_css_bytes": 266108,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 1064915,
+            "render_blocking_ms": 145,
+            "bootup_time_ms": 321,
+            "total_bytes": 3435923,
+            "main_thread_ms": 1093,
+            "third_parties": [
+              {
+                "entity": "YouTube",
+                "blocking_ms": 0,
+                "main_thread_ms": 259,
+                "transfer_bytes": 1141145
+              },
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 43,
+                "transfer_bytes": 183347
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 118978
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 0,
+                "main_thread_ms": 19,
+                "transfer_bytes": 25030
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.28,
+                "transfer_bytes": 1368
+              },
+              {
+                "entity": "Google/Doubleclick Ads",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.21,
+                "transfer_bytes": 291
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 4
+          },
+          {
+            "file": "lighthouse-vendor-prod-desktop-run5.json",
+            "finalUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "requestedUrl": "https://darivreme.com/robert-zhelyazkov/",
+            "fetchTime": "2026-12-07T12:59:53.520Z",
+            "lhVersion": "12.8.2",
+            "perf": 97,
+            "a11y": 90,
+            "bp": 96,
+            "seo": 100,
+            "fcp_ms": 626,
+            "lcp_ms": 1032,
+            "cls": 0.05,
+            "tbt_ms": 0,
+            "si_ms": 1324,
+            "tti_ms": 1034,
+            "unused_css_ms": 120,
+            "unused_css_bytes": 266108,
+            "unused_js_ms": 0,
+            "unused_js_bytes": 1064911,
+            "render_blocking_ms": 0,
+            "bootup_time_ms": 389,
+            "total_bytes": 3436245,
+            "main_thread_ms": 1099,
+            "third_parties": [
+              {
+                "entity": "YouTube",
+                "blocking_ms": 0,
+                "main_thread_ms": 263,
+                "transfer_bytes": 1141466
+              },
+              {
+                "entity": "Google Tag Manager",
+                "blocking_ms": 0,
+                "main_thread_ms": 62,
+                "transfer_bytes": 183347
+              },
+              {
+                "entity": "Google Fonts",
+                "blocking_ms": 0,
+                "main_thread_ms": 0,
+                "transfer_bytes": 118978
+              },
+              {
+                "entity": "Other Google APIs/SDKs",
+                "blocking_ms": 0,
+                "main_thread_ms": 18,
+                "transfer_bytes": 25030
+              },
+              {
+                "entity": "Mailchimp",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.24,
+                "transfer_bytes": 1368
+              },
+              {
+                "entity": "Google/Doubleclick Ads",
+                "blocking_ms": 0,
+                "main_thread_ms": 0.2,
+                "transfer_bytes": 292
+              }
+            ],
+            "third_party_blocking_ms": 0,
+            "run_idx": 5
+          }
+        ],
+        "summary": {
+          "perf": {
+            "n": 5,
+            "median": 94,
+            "min": 89,
+            "max": 97,
+            "p25": 92,
+            "p75": 96
+          },
+          "a11y": {
+            "n": 5,
+            "median": 90,
+            "min": 90,
+            "max": 90,
+            "p25": 90,
+            "p75": 90
+          },
+          "bp": {
+            "n": 5,
+            "median": 96,
+            "min": 93,
+            "max": 96,
+            "p25": 96,
+            "p75": 96
+          },
+          "seo": {
+            "n": 5,
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "p25": 100,
+            "p75": 100
+          },
+          "fcp_ms": {
+            "n": 5,
+            "median": 657,
+            "min": 600,
+            "max": 928,
+            "p25": 626,
+            "p75": 755
+          },
+          "lcp_ms": {
+            "n": 5,
+            "median": 1157,
+            "min": 1021,
+            "max": 1906,
+            "p25": 1032,
+            "p75": 1643
+          },
+          "cls": {
+            "n": 5,
+            "median": 0.05,
+            "min": 0.05,
+            "max": 0.05,
+            "p25": 0.05,
+            "p75": 0.05
+          },
+          "tbt_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 42,
+            "p25": 0,
+            "p75": 0
+          },
+          "si_ms": {
+            "n": 5,
+            "median": 1510,
+            "min": 1324,
+            "max": 1687,
+            "p25": 1421,
+            "p75": 1593
+          },
+          "tti_ms": {
+            "n": 5,
+            "median": 1160,
+            "min": 1021,
+            "max": 3580,
+            "p25": 1034,
+            "p75": 1906
+          },
+          "unused_css_ms": {
+            "n": 5,
+            "median": 120,
+            "min": 70,
+            "max": 160,
+            "p25": 120,
+            "p75": 120
+          },
+          "unused_css_bytes": {
+            "n": 5,
+            "median": 266108,
+            "min": 266108,
+            "max": 266108,
+            "p25": 266108,
+            "p75": 266108
+          },
+          "unused_js_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 320,
+            "p25": 0,
+            "p75": 80
+          },
+          "unused_js_bytes": {
+            "n": 5,
+            "median": 1064844,
+            "min": 1062069,
+            "max": 1064915,
+            "p25": 1064797,
+            "p75": 1064911
+          },
+          "render_blocking_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 168,
+            "p25": 0,
+            "p75": 145
+          },
+          "bootup_time_ms": {
+            "n": 5,
+            "median": 383,
+            "min": 309,
+            "max": 398,
+            "p25": 321,
+            "p75": 389
+          },
+          "total_bytes": {
+            "n": 5,
+            "median": 3436245,
+            "min": 3435923,
+            "max": 3446466,
+            "p25": 3435934,
+            "p75": 3436590
+          },
+          "main_thread_ms": {
+            "n": 5,
+            "median": 1099,
+            "min": 1059,
+            "max": 1260,
+            "p25": 1093,
+            "p75": 1149
+          },
+          "third_party_blocking_ms": {
+            "n": 5,
+            "median": 0,
+            "min": 0,
+            "max": 6,
+            "p25": 0,
+            "p75": 0
+          }
+        }
+      }
+    }
+  }
+}
